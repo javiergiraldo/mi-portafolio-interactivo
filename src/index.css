@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #afafaf;
+}
+
+.max-w-xs.hovered {
+  scale: 1.05;
+  background-color: #a8d6f4; /* Un color celeste muy claro */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Un poco más de sombra al hacer hover */
+}
+
+.max-w-xs.hovered h3 {
+  color: #31b1c5; /* Un tono de celeste más fuerte para el título al hacer hover */
+}
+
+/* Transiciones suaves */
+.max-w-xs {
+  transition-property: transform, background-color, box-shadow;
+  transition-duration: 0.1s;
+  transition-timing-function: ease-in-out;
+}
+
+.max-w-xs h3 {
+  transition: color 0.2s ease-in-out;
+}
